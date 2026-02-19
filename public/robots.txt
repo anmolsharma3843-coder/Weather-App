@@ -1,0 +1,8 @@
+# Allow all crawlers to index everything
+User-agent: *
+Allow: /
+
+# Block sensitive or unnecessary paths
+Disallow: /admin/
+Disallow: /api/
+disallow: /downloads/

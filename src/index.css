@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme{
+  --breakpoint-sm: 23.438rem;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
